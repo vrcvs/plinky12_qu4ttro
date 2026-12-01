@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2 – December 2026
+- Fixed: START (start mode) and CUE were on row 1, pads 13 and 14, under the logo of the Chords faceplate, so they could not be touched. They are now on row 15, pads 6 and 7, and work as before
+- Also works with the Blocks faceplate, with no setting to change
+- Manuals: a "What's new in 1.2" page after the cover
+
 ## 1.1 – November 2026
 Up to 4 of your own multisample banks at once.
 - PRE opens only Plinky's system picker, which now lists your own banks in PLINKY/BANKS too and previews on the selected track itself, so auditioning never needs memory for an extra bank. The alternative SD browser (● in PRE) is gone: it was a duplicate and did not let you pick sounds on current firmware

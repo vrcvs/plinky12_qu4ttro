@@ -1,6 +1,6 @@
 # QU4TTRO by VRCVS
 
-**A four-track polyrhythmic looper panel for [Plinky 12](https://plinky12.com)** (designed for the Chords faceplate).
+**A four-track polyrhythmic looper panel for [Plinky 12](https://plinky12.com)** (designed for the Chords faceplate, also works with Blocks).
 
 Four melodic tracks side by side, plonky-style: each 8×6 sector is a set of strings a fifth apart, always in key and scale, with pressure-sensitive dynamics and glide when you slide between pads. Every track has its own looper, length, grid and direction, so loops drift against each other into evolving polyrhythms.
 
